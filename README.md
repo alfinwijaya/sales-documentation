@@ -16,6 +16,19 @@ Welcome to the Sales Administration technical and standard operating procedure d
       </p>
     </div>
   </a>
+
+  <a href="#/new-features/authorization_decorator" style="color: inherit;">
+    <div class="doc-card">
+      <div class="doc-card-value" style="display: flex; justify-content: space-between; align-items: center;">
+        <span>Authorization Decorator</span>
+        <span class="badge gray">Draft</span>
+      </div>
+      <p style="margin: 8px 0 0 0; font-size: 0.88em; color: var(--text-muted); font-weight: 400;">
+        Protect endpoints with permission keys whose allowed authorities live in the database, editable without a redeploy.
+      </p>
+    </div>
+  </a>
+
 </div>
 
 ## Enhancement
